@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.env
+meeting.wav
+meeting.txt
+last_summary_url.txt
